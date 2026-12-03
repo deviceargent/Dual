@@ -1,5 +1,5 @@
 # Dual Search: Side-by-Side Split View
-[![Available on Microsoft Edge Add-ons](https://shields.io)](https://microsoft.com)
+[![Available on Microsoft Edge Add-ons](https://shields.io/Available%20on-Microsoft%20Edge%20Add--ons-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoft.com/fgjjaodpdhoffpbekefadkfpdcdddpfm)
 
 
 A lightweight Chromium browser extension (Manifest V3) that automatically opens a secondary search engine in native **Split View** alongside your primary search—allowing you to compare results side by side in real time.
