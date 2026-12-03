@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { font-family: system-ui, sans-serif; padding: 20px; width: 380px; color: #222; }
+    h2 { font-size: 16px; margin-top: 0; margin-bottom: 16px; }
+    .row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid #eee; }
+    .text { padding-right: 12px; }
+    .title { font-weight: 600; font-size: 13px; margin-bottom: 3px; }
+    .desc { font-size: 12px; color: #666; }
+    #status { font-size: 12px; color: #0078d4; height: 16px; text-align: right; }
+  </style>
+</head>
+<body>
+  <h2 data-i18n="optionsHeader"></h2>
+  <div class="row">
+    <div class="text">
+      <div class="title" data-i18n="syncSearchTitle"></div>
+      <div class="desc" data-i18n="syncSearchDesc"></div>
+    </div>
+    <input type="checkbox" id="syncQueries">
+  </div>
+  <div class="row">
+    <div class="text">
+      <div class="title" data-i18n="sameTabTitle"></div>
+      <div class="desc" data-i18n="sameTabDesc"></div>
+    </div>
+    <input type="checkbox" id="closeOtherOnSameTab">
+  </div>
+  <div class="row">
+    <div class="text">
+      <div class="title" data-i18n="newTabTitle"></div>
+      <div class="desc" data-i18n="newTabDesc"></div>
+    </div>
+    <input type="checkbox" id="closeBothOnNewTab">
+  </div>
+  <div id="status"></div>
+  <script src="options.js"></script>
+</body>
+</html>

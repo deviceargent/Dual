@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { font-family: system-ui, sans-serif; width: 250px; padding: 14px; margin: 0; color: #222; }
+    .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid #eee; }
+    .title { font-weight: 700; font-size: 14px; }
+    .field { margin-bottom: 10px; }
+    label { display: block; font-size: 11px; color: #555; margin-bottom: 4px; font-weight: 600; }
+    select { width: 100%; padding: 6px; border-radius: 4px; border: 1px solid #ccc; font-size: 13px; }
+    button { width: 100%; margin-top: 8px; padding: 7px; background: #f3f4f6; border: 1px solid #d1d5db; border-radius: 4px; cursor: pointer; font-size: 12px; font-weight: 600; }
+    button:hover { background: #e5e7eb; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <span class="title" id="statusLabel"></span>
+    <input type="checkbox" id="enabledToggle">
+  </div>
+  <div class="field">
+    <label data-i18n="primaryEngineLabel"></label>
+    <select id="primarySelect">
+      <option value="bing">Bing</option>
+      <option value="google">Google</option>
+      <option value="duckduckgo">DuckDuckGo</option>
+      <option value="brave">Brave Search</option>
+      <option value="yahoo">Yahoo</option>
+    </select>
+  </div>
+  <div class="field">
+    <label data-i18n="secondaryEngineLabel"></label>
+    <select id="secondarySelect">
+      <option value="google">Google</option>
+      <option value="bing">Bing</option>
+      <option value="duckduckgo">DuckDuckGo</option>
+      <option value="brave">Brave Search</option>
+      <option value="yahoo">Yahoo</option>
+    </select>
+  </div>
+  <button id="openOptions" data-i18n="openOptionsBtn"></button>
+  <script src="popup.js"></script>
+</body>
+</html>

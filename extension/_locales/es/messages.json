@@ -1,0 +1,50 @@
+{
+  "extName": {
+    "message": "Dual Search: Búsqueda en Pantalla Dividida"
+  },
+  "extDescription": {
+    "message": "Abre automáticamente un segundo buscador en pantalla dividida junto a tu búsqueda principal."
+  },
+  "popupTitle": {
+    "message": "Dual Search"
+  },
+  "statusActive": {
+    "message": "Extensión Activa"
+  },
+  "statusPaused": {
+    "message": "Extensión Pausada"
+  },
+  "primaryEngineLabel": {
+    "message": "Buscador Principal (Izquierda)"
+  },
+  "secondaryEngineLabel": {
+    "message": "Buscador Secundario (Derecha)"
+  },
+  "openOptionsBtn": {
+    "message": "Opciones Avanzadas"
+  },
+  "optionsHeader": {
+    "message": "Configuración de Dual Search"
+  },
+  "syncSearchTitle": {
+    "message": "Sincronización en vivo"
+  },
+  "syncSearchDesc": {
+    "message": "Actualiza automáticamente la otra mitad si modificas el término de búsqueda."
+  },
+  "sameTabTitle": {
+    "message": "Al abrir un resultado en la misma pestaña"
+  },
+  "sameTabDesc": {
+    "message": "Cierra la otra mitad de la pantalla dividida para ver la web elegida a pantalla completa."
+  },
+  "newTabTitle": {
+    "message": "Al abrir un resultado en una pestaña nueva"
+  },
+  "newTabDesc": {
+    "message": "Cierra ambas páginas de búsqueda cuando el enlace se abre en una pestaña aparte."
+  },
+  "savedStatus": {
+    "message": "Preferencias guardadas"
+  }
+}

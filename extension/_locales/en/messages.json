@@ -1,0 +1,50 @@
+{
+  "extName": {
+    "message": "Dual Search: Side-by-Side Split View"
+  },
+  "extDescription": {
+    "message": "Automatically open a secondary search engine in native Split View alongside your primary search."
+  },
+  "popupTitle": {
+    "message": "Dual Search"
+  },
+  "statusActive": {
+    "message": "Extension Active"
+  },
+  "statusPaused": {
+    "message": "Extension Paused"
+  },
+  "primaryEngineLabel": {
+    "message": "Primary Engine (Left)"
+  },
+  "secondaryEngineLabel": {
+    "message": "Secondary Engine (Right)"
+  },
+  "openOptionsBtn": {
+    "message": "Advanced Settings"
+  },
+  "optionsHeader": {
+    "message": "Dual Search Settings"
+  },
+  "syncSearchTitle": {
+    "message": "Live query sync"
+  },
+  "syncSearchDesc": {
+    "message": "Automatically update the companion pane when you refine your search query."
+  },
+  "sameTabTitle": {
+    "message": "When opening a result in the same tab"
+  },
+  "sameTabDesc": {
+    "message": "Close the other search pane so the selected page expands to full screen."
+  },
+  "newTabTitle": {
+    "message": "When opening a result in a new tab"
+  },
+  "newTabDesc": {
+    "message": "Close both search panes when a result link opens in a separate tab."
+  },
+  "savedStatus": {
+    "message": "Preferences saved"
+  }
+}
