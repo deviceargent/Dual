@@ -31,7 +31,7 @@ A lightweight Chromium browser extension (Manifest V3) that automatically opens 
 
 ## Privacy Policy
 
-Dual Search does not collect or transmit any user data. Read the full [Privacy Policy]([https://github.io](https://deviceargent.github.io/Dual/)).
+Dual Search does not collect or transmit any user data. Read the full [Privacy Policy][([https://github.io](https://deviceargent.github.io/Dual/))](https://deviceargent.github.io/Dual/).
 
 ## License
 
