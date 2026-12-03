@@ -2,6 +2,10 @@
 
 A lightweight Chromium browser extension (Manifest V3) that automatically opens a secondary search engine in native **Split View** alongside your primary search—allowing you to compare results side by side in real time.
 
+## Install
+
+- **Microsoft Edge:** [Get it on Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/fgjjaodpdhoffpbekefadkfpdcdddpfm)
+
 ## Features
 
 - **Automatic Split View:** Start typing in your address bar as usual; Dual Search detects your primary search and opens your chosen secondary engine right next to it using Chromium's native `splitWithTabId` API.
@@ -27,7 +31,7 @@ A lightweight Chromium browser extension (Manifest V3) that automatically opens 
 
 ## Privacy Policy
 
-Dual Search does not collect or transmit any user data. Read the full [Privacy Policy](https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME/).
+Dual Search does not collect or transmit any user data. Read the full [Privacy Policy](https://github.io).
 
 ## License
 
